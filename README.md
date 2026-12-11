@@ -1,8 +1,8 @@
-# Таблица целиком · dsh-table-expand
+﻿# Таблица целиком · dsh-table-expand
 
 Плагин для Web-интерфейса [DeepSeek Harness](https://github.com/deepseek-ai): у каждой Markdown-таблицы появляется кнопка разворота, а сама таблица открывается поверх страницы целиком — без горизонтальной прокрутки внутри узкой колонки чата.
 
-![Было и стало](docs/images/preview.png)
+![Было и стало](docs/images/before-after.png)
 
 ## Зачем это нужно
 
@@ -79,7 +79,7 @@ dsh plugin --profile desktop add github:artpauk/dsh-table-expand
 | `locale/` | подписи на русском и английском |
 | `icon.svg` | иконка плагина в списке плагинов DSH |
 | `docs/DETAIL.md` | описание, которое DSH показывает на странице плагина |
-| `docs/images/preview.png` | картинка «было / стало» из этого README |
+| `docs/images/before-after.png` | картинка «было / стало» из этого README |
 
 ## Ограничения
 
