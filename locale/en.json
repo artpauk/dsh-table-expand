@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Table full view",
+    "description": "Puts an expand control on every table and opens the table in a centered overlay that scrolls vertically and horizontally without clipping the page.",
+    "detail": "docs/DETAIL.md"
+  }
+}

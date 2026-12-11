@@ -1,0 +1,47 @@
+{
+  "name": "dsh-table-expand",
+  "version": "1.0.0",
+  "description": "Adds an expand control to every table in the DeepSeek Harness Web UI and opens it in a centered overlay that scrolls vertically.",
+  "license": "MIT",
+  "author": "artpauk",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "table",
+    "markdown",
+    "web-ui"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/artpauk/dsh-table-expand.git"
+  },
+  "homepage": "https://github.com/artpauk/dsh-table-expand#readme",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}

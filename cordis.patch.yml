@@ -1,0 +1,4 @@
+# dsh-table-expand bundle patch: inserts its client row into the Web roster.
+- insert:
+    - id: ui-table-expand
+      name: 'dsh-table-expand'
